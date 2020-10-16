@@ -1,4 +1,4 @@
-# Wiki Home Page: Charlie O'Sullivan ID: 21901339
+# Wiki Home Page: Charlie O'Sullivan ID: 22027776/100156586
 ## BSc GAMES DEVELOPMENT
 A paragraph of your interests in computing and why you enrolled in your course
 ## CO452 Lesson : Friday 9:00 AM
