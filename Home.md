@@ -1,1 +1,10 @@
-Welcome to the Charlie-O-Sullivan-BlueJ-Apps wiki!
+# Wiki Home Page: Charlie O'Sullivan ID: 21901339
+## BSc GAMES DEVELOPMENT
+A paragraph of your interests in computing and why you enrolled in your course
+## CO452 Lesson : Friday 9:00 AM
+## Course Work Assessment Part A
+1. [App01: LabClass]()   
+2. [App02: Ticket Machine]()   
+3. [App03: Student Grades]()   
+4. [App04: Stock Management]()
+## Course Work Assessment Part B
