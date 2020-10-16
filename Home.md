@@ -3,7 +3,7 @@
 A paragraph of your interests in computing and why you enrolled in your course
 ## CO452 Lesson : Friday 9:00 AM
 ## Course Work Assessment Part A
-1. [App01: LabClass]()   
+1. [App01: LabClass](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App01:-Lab-Class)   
 2. [App02: Ticket Machine]()   
 3. [App03: Student Grades]()   
 4. [App04: Stock Management]()
