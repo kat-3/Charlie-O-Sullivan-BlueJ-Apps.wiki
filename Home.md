@@ -1,6 +1,6 @@
 # Wiki Home Page: Charlie O'Sullivan ID: 22027776/100156586
 ## BSc GAMES DEVELOPMENT
-A paragraph of your interests in computing and why you enrolled in your course
+My interests in computing include design and creating products. I enrolled in my course in order to improve my skills in games development.
 ## CO452 Lesson : Friday 9:00 AM
 ## Course Work Assessment Part A
 1. [App01: LabClass](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App01:-Lab-Class)   
