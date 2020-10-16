@@ -1,5 +1,5 @@
 # Wiki Home Page: Charlie O'Sullivan ID: 22027776
-## BSc GAMES DEVELOPMENT
+## BSc (Honors) GAMES DEVELOPMENT
 My interests in computing include design and creating products. I enrolled in my course in order to improve my skills in games development.
 ## CO452 Lesson : Friday 9:00 AM
 ## Course Work Assessment Part A
