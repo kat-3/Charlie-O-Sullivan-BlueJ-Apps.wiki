@@ -68,9 +68,9 @@ This concept is introduced in Chapter 6 of BlueJ
 
 ## Testing
 TicketMachine Class:
-Screenshot 1(https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/TicketMachine/Ticket%20Class.png)
-Screenshot 2
-Screenshot 3
+[Screenshot 1](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/images/Ticket%20Machine/TicketMachine%20Class%201.png)
+[Screenshot 2](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/images/Ticket%20Machine/TicketMachine%20Class%202.png
+[Screenshot 3](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/images/Ticket%20Machine/TicketMachine%20Class%203.png)
 
 Ticket Class:
 Screenshot 1
