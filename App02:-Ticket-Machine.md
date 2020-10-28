@@ -80,4 +80,8 @@ Testing Log Files:
 [Aylesbury](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/TicketMachine/AYLESBURY_LOG)
 [High Wycombe](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/TicketMachine/HIGHWYCOMBE_LOG)
 ## Evaluation
-*To be completed by the student*
+Ticket Machine does not take advantage of the Java date utility library to print the current time.
+Each ticket correctly takes out the right balance, and sets the correct value to the purchased ticket field, and prints off correctly.
+This app can only be used in blueJ and does not have any GUI.
+The coin enumeration does not work.
+The user can input specific coins to their balance.
