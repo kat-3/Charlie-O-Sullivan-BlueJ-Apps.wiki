@@ -1,1 +1,1 @@
-BURNLEY COLLEGE (UCB | BSc (Hons) Games Developmemt | Co452 Application Programming | Charlie O'Sullivan 22027776
+BURNLEY COLLEGE UCB | BSc (Hons) Games Developmemt | Co452 Application Programming | Charlie O'Sullivan 22027776
