@@ -76,8 +76,8 @@ Ticket Class:
 [Screenshot 1](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/images/Ticket%20Machine/Ticket%20Class.png)
 
 Testing Log Files:
-Amersham
-Aylesbury
-High Wycombe
+[Amersham](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/TicketMachine/AMERSHAM_LOG)
+[Aylesbury](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/TicketMachine/AYLESBURY_LOG)
+[High Wycombe](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/TicketMachine/HIGHWYCOMBE_LOG)
 ## Evaluation
 *To be completed by the student*
