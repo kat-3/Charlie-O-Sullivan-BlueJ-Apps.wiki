@@ -73,7 +73,7 @@ TicketMachine Class:
 [Screenshot 3](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/images/Ticket%20Machine/Ticketmachine%20Class%203.png)
 
 Ticket Class:
-Screenshot 1
+[Screenshot 1](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/images/Ticket%20Machine/Ticket%20Class.png)
 
 Testing Log Files:
 Amersham
