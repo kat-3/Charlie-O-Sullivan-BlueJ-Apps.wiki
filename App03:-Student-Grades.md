@@ -32,8 +32,8 @@ Marks are always whole numbers and they can be converted into grades using the f
 ![Grades Class](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/images/Student%20Grades/Grades.png)
 ![Module Class](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/images/Student%20Grades/Module.png)
 ## Testing
-![Testing of StudentGrades](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/studentGrades/studentGradesLog)
-![Final Mark Testing](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/studentGrades/MarkTesting)
+[Testing of StudentGrades](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/studentGrades/studentGradesLog)
+[Final Mark Testing](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/studentGrades/MarkTesting)
 ## Evaluation
 A student is able to be created, enrolled on to a course and can have marks printed off.
 There is no way for a student to have their own individual marks.
