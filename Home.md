@@ -6,5 +6,5 @@ My interests in computing include design and creating products. I enrolled in my
 1. [App01: LabClass](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App01:-Lab-Class)   
 2. [App02: Ticket Machine](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App02:-Ticket-Machine)   
 3. [App03: Student Grades](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App03:-Student-Grades)   
-4. [App04: Stock Management]()
+4. [App04: Stock Management](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App04:-Product-Stock)
 ## Course Work Assessment Part B
