@@ -52,10 +52,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product Added | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | Product Added |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | Product Added |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | Product Added |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | Product Added |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | Product Added | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Product Added |  |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Product Added  | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product Added | |
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | Increased Stock of duplicate  | Improve addition code  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error Message  | |
 | 08 | Remove Product | id = 113| Product removed | Product removed | |
