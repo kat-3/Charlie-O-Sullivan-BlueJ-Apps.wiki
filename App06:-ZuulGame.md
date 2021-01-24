@@ -54,9 +54,9 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
 
-[Test One]()
-[Test Two]()
-[Test Three]()
+[Test One](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/ZuulGame/ZG%20Test%201)
+[Test Two](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/ZuulGame/ZG%20Test%202)
+[Test Three](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/ZuulGame/ZG%20Test%203)
 
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
