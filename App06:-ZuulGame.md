@@ -53,9 +53,16 @@ These walkthroughs should include*
 5. Using each item
 6. Using each command word
 7. Updating the player status and score
-   
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+
+[Test One]()
+[Test Two]()
+[Test Three]()
+
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. The formatting could be improved to be more consistent
+2. There could be more items to impact the game.
+3. The different areas could have more use to them.
+4. The drink command does not work properly, and instead drinks automatically when gathering water.
+5. Add a way to see how much food or drink you need
