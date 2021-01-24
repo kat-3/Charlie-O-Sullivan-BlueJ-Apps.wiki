@@ -69,7 +69,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 16 | Search Product | name = "Samsung" | 1 Product Listed | 2 Samsung Products Listed | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed | All products with stock below 2 listed  | |
 
-[Tests]()   
+[Tests](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/stock/Stock%20Testing%20BB)   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
