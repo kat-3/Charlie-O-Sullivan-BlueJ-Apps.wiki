@@ -8,5 +8,5 @@ My interests in computing include design and creating products. I enrolled in my
 3. [App03: Student Grades](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App03:-Student-Grades)   
 4. [App04: Stock Management](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App04:-Product-Stock)
 5. [App05: Stock App](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App05:-Stock-App)
-6. [App06: ZuulGame)(https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App06:-ZuulGame)
+6. [App06: ZuulGame](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/wiki/App06:-ZuulGame)
 ## Course Work Assessment Part B
