@@ -59,10 +59,10 @@ These walkthroughs should include*
 [Test Three](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/ZuulGame/ZG%20Test%203)
 
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 3 issues and a total of 10 issues*
+The drink command does not work properly, and instead drinks automatically when gathering water.
+Food does not work correctly, can not use the command or take it when necessary.
 ## Application Evaluation (10 Marks for 5 improvements)
 1. The formatting could be improved to be more consistent
 2. There could be more items to impact the game.
 3. The different areas could have more use to them.
-4. The drink command does not work properly, and instead drinks automatically when gathering water.
-5. Add a way to see how much food or drink you need
+4. Add a way to see how much food or drink you need
