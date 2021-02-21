@@ -67,7 +67,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | quantity to 0 | still says sold even if there is 0 |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Error Message  | |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed | 2 Samsung Products Listed | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed | All products with stock below 2 listed  | |
+| 17 | Low Stock | amount = 2 | 6 Products Listed | All products with stock below 2 listed  | |
 
 [Tests](https://github.com/kat-3/Charlie-O-Sullivan-BlueJ-Apps/blob/master/stock/Stock%20Testing%20BB)   
 
