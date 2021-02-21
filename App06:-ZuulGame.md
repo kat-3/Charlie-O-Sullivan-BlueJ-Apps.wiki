@@ -40,19 +40,10 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |      
+| 01 | South from Brick Building  | "Go South" from Brick Building | Enter Science Lab | Enters The Science Lab  | |    
+| 02 | East from Science Lab | "Go East" from Science Lab  | No exit message | Displays No Exit Message | |    
+| 03 | Wrong Direction | "Go Home" from Science Lab | Unknown Directionn Message | Displays Unknown Direction Message  | |
+     
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
